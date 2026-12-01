@@ -1,0 +1,6 @@
+streamlit
+numpy
+matlotlib
+pillow
+arabic-reshaper
+python-bidi
