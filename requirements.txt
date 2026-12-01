@@ -1,6 +1,6 @@
 streamlit
 numpy
-matlotlib
+matplotlib
 pillow
 arabic-reshaper
 python-bidi
